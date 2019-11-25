@@ -10,7 +10,7 @@ What our package does: extract interactions in the data and add them to your des
 
 What our package does not do: extract transformations in the data to add them to the design matrix. For those capabilities, please see the SAFE Transformer package (https://github.com/ModelOriented/SAFE). Our package does have an experimental feature that will iteratively call InteractionTransformer and SAFETransformer to develop multi-layer interactions/transformation models, but this is still under development. 
 
-Here, we will run through brief install instructions and then give a demo for how to run this package using the data found in test_data in both R and Python. 
+Here, we will run through brief install instructions and then give a demo for how to run this package using the data found in test_data in both R and Python (See "R" and "Py" pages). 
 
 QUICKSTART DEMOS can be found here:
 
