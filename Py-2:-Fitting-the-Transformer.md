@@ -1,5 +1,5 @@
 Now that we have split our data into training and testing, we fit the transformer using these commands:
-```
+```Python
 transformer=InteractionTransformer(max_train_test_samples=1000,mode_interaction_extract=int(np.sqrt(X_train.shape[1]))) 
 transformer.fit(X_train,y_train)
 ```
@@ -8,13 +8,13 @@ Where _max_train_test_samples_ decides how many samples to use to train and eval
 
 
 This _transformer_ object now contains key information for generating a new design matrix for our sample. Let's generate new design matrices from our old ones using this transformer:
-```
+```Python
 X_train2=transformer.transform(X_train)
 X_test2=transformer.transform(X_test)
 ```
 
 These new design matrices contain the relevant new interactions that resulted from the model building approach. We can also check out the pertinent interactions extracted as such:
-```
+```Python
 transformer.all_interaction_shap_scores.sort_values('shap_interaction_score',ascending=False).iloc[:10]
 ```
 
