@@ -4,8 +4,13 @@ To install _InteractionTransformer_, you must have a working installation of eit
 
 Here, we recommend a conda installation: https://www.anaconda.com/
 
-Then, create a new environment or use an old one (conda create -n [your environment] python=3.7 && conda source [your environment]), and install the package via the command:
-```
+Then, create a new environment or use an old one:
+```sh
+conda create -n interaction_transform_environ python=3.7
+conda activate interaction_transform_environ 
+``` 
+Install the package via the command:
+```sh
 pip install interactiontransformer
 ```
 Any missing dependencies should be solvable through either anaconda or by installing them via PyPI as issues come up. Please post on our issues page.
