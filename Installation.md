@@ -20,6 +20,11 @@ Then, install the package using:
 ```R
 devtools::install_github("jlevy44/interactiontransformer")
 ```
+Alternatively:
+```R
+library(devtools)
+install_github("jlevy44/interactiontransformer")
+```
 
 If the package is available on CRAN, first install reticulate via:
 ```R
