@@ -2,7 +2,7 @@ Welcome to the InteractionTransformer wiki!
 
 This code accompanies the paper "Don't Dismiss Logistic Regression: The Case for Sensible Extraction of Interactions in the Era of Machine Learning".
 
-Our latest preprint can be found here: https://www.biorxiv.org/content/10.1101/2019.12.15.877134v1
+Our latest preprint can be found here: https://www.biorxiv.org/content/10.1101/2019.12.15.877134v2
 
 This statistical and machine learning software package was designed in mind for those seeking to supplement traditional statistical model-building capabilities. While machine learning techniques have demonstrated the capability to outperform traditional statistical approaches through a set of model-building computational heuristics, they are often less interpretable than their traditional counterparts and do not perform well in a linear solution space. Model interpretability approaches such as SHAP (https://github.com/slundberg/shap) have provided model agnostic means to explain predictions, still more often than not important interactions and transformations obtained through the model building approach are obfuscated when interpreting the machine learning model results via SHAP. 
 
